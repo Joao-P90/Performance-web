@@ -1,0 +1,46 @@
+# Descrição do projeto
+Meu primeiro projeto, de uma página de fotografias desenvolvido com HTML, CSS e JavaScript. A aplicação foi utilizada para realizar testes de análise e otimização de performance web, aplicando boas práticas como conversão de imagens para WebP, lazy loading, minificação de arquivos e remoção de código não utilizado.
+
+## Comparativo Antes e Depois
+
+| Métrica     | Antes | Depois |
+| ----------- | ----- | ------ |
+| Performance | 68    | 100     |
+
+### Principais Melhorias Observadas
+
+Após a aplicação das técnicas de otimização, a pontuação de Performance aumentou de 68 para 100 pontos.
+
+As melhorias que mais contribuíram para esse resultado foram:
+
+* Conversão das imagens para o formato WebP.
+* Redimensionamento das imagens.
+* Implementação de lazy loading.
+* Remoção de código JavaScript não utilizado.
+* Remoção de estilos CSS não utilizados.
+* Aplicação de minificação nos arquivos.
+
+### Insights do Lighthouse Após as Otimizações
+
+* Melhorar a entrega de imagens (economia estimada de 7.492 KiB).
+* Uso eficiente de cache (economia estimada de 7.642 KiB).
+* Redução de solicitações que bloqueavam a renderização.
+* Melhor gerenciamento da descoberta de recursos críticos para o Largest Contentful Paint (LCP).
+
+### Conclusão
+
+As otimizações aplicadas reduziram a quantidade de dados transferidos e melhoraram o carregamento inicial da página. O maior impacto foi observado na otimização das imagens, que representavam a maior parte do peso da aplicação.
+
+#### Resultado Antes
+
+![Antes](antes.png)
+![Antes](antes2.png)
+
+#### Resultado Depois
+
+![Depois](depois.png)
+![Depois](depois2.png)
+
+#### Observação
+
+Em ambiente local não foi possível configurar cabeçalhos HTTP de cache. Em produção, recomenda-se utilizar cache de longo prazo para imagens, CSS e JavaScript.
